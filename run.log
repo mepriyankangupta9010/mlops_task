@@ -1,0 +1,8 @@
+2026-07-21 17:48:10,600 - INFO - Program started.
+2026-07-21 17:48:10,600 - INFO - Configuration loaded successfully.
+2026-07-21 17:48:10,600 - INFO - Rows processed: 9999
+2026-07-21 17:48:10,600 - INFO - Rolling mean calculated.
+2026-07-21 17:48:10,600 - INFO - Signal generated.
+2026-07-21 17:48:10,600 - INFO - Signal Rate: 0.49884988498849886
+2026-07-21 17:48:10,600 - INFO - metrics.json written successfully.
+2026-07-21 17:48:10,601 - INFO - Program completed successfully.
